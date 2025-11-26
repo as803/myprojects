@@ -1,0 +1,28 @@
+body{
+    margin: auto;
+    padding: auto;
+    background-image: url(./IMG-20251117-WA0040.jpg);
+    background-attachment: fixed;
+    background-size:cover;
+    background-position: center;
+}
+section{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+}
+.container{
+    width: 30%;
+
+}
+.containers{
+width: 50%;
+background-color: white;
+
+}
+button{
+    width: 100%;
+    background-color: lightseagreen;
+}

@@ -1,0 +1,26 @@
+
+body{
+     background-color: white;
+     margin: auto;
+     padding: auto;
+}
+.section{
+    font-size: 20px;
+    padding: 10px;
+display: flex;
+flex-direction: column;
+    margin: auto;
+width: 50%;
+height: 30%;
+background-color: aliceblue;
+opacity: 0.5;
+justify-content: center;
+    
+}
+.section a{
+    text-decoration: none;
+    padding: 20px;
+    text-align: center;
+    color: black;
+    margin: 40px;
+}

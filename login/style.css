@@ -1,0 +1,81 @@
+body{
+    padding: auto;
+    margin: auto;
+    background-image: url(./pic.jpg);
+    height: 100vh;
+    width: 100%;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+}
+.form-container{
+    
+ text-align: center;
+    border: 5px solid white;
+    align-items: center;
+    width: 50%;
+    height: 60%;
+    align-items: center;
+    border-radius: 10px;
+    margin: auto;
+    background:transparent
+
+}
+input{
+    size: 5px;
+    border-radius: 50px;
+    box-sizing: border-box;
+    font-size: 20px;
+    margin: 10px;
+    padding: 10px;
+    
+}
+button{
+     size: 5px;
+    width: 40%;
+    border-radius: 50px;
+    box-sizing: border-box;
+    font-size: 20px;
+    padding: 10px;
+
+       animation: bounce 3s;
+
+}
+p{
+    margin-left: 10px;
+    font-size: 20px;
+    text-decoration: none;
+    color: black;
+}
+.check{
+    
+    color: black;
+    font-size: 20px;
+    text-decoration: none;
+   justify-content: space-between;
+}
+button:hover{
+    background-color: blue;
+    transition: all 0.3s ease;
+}
+@keyframes bounce{
+    0%{
+        background-color: aqua;
+       transform: scaleY(2.2);
+    }
+    50%{
+        background-color: yellow;
+        transform: translate(49px);
+    }
+    75%{
+        background-color: yellowgreen;
+        transform: skewX(32px);
+    }
+    100%{
+                background-color: aqua;
+       transform: scaleY(1.1);
+    }
+}
+.check label{
+    gap: 5px;
+}

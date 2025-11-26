@@ -1,0 +1,16 @@
+.container{
+    padding: auto;
+    margin: auto;
+    
+    
+}
+img{
+    width: 300px;
+    height: 300px;
+   display:inline-block;
+   margin: 30px;
+}
+.sehemu{
+    text-align: center;
+    color: darkcyan;
+}
